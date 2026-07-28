@@ -11,3 +11,14 @@ class Shape(ABC):
     @abstractmethod
     def perimeter(self):
         pass
+
+class circle(Shape):
+    def __init__(self, radius):
+        super().__init__("Circle")
+        self.radius = radius
+
+    def area(self):
+        return 3.14 * self.self.radius ** 2
+    
+    def perimeter(self):
+        return 2 * 3.14 * self.self.radius
