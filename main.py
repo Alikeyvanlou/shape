@@ -1,4 +1,5 @@
 from abc import ABC, abstractmethod
+import math
 
 class Shape(ABC):
     def __init__(self, name):
@@ -18,7 +19,9 @@ class Circle(Shape):
         self.radius = radius
 
     def area(self):
-        return 3.14159 * self.radius ** 2
+        result = math.pi * self.radius ** 2
+        return result 
 
     def perimeter(self):
-        return 2 * 3.14159 * self.radius
+        result = 2 * math.pi * self.radius
+        return result
